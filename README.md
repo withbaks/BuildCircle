@@ -4,9 +4,9 @@ Community-powered impact platform. Connect verified partners with support reques
 
 ## User Types
 
-- **Verified Partners** — Charities, NGOs, community groups. Get verified, browse requests, back and execute projects.
-- **Community Members** — Individuals who submit support requests, contribute, and track impact.
-- **Public Visitors** — Explore projects and transparency dashboard without an account.
+- **Verified Partners**: Charities, NGOs, community groups. Get verified, browse requests, back and execute projects.
+- **Community Members**: Individuals who submit support requests, contribute, and track impact.
+- **Public Visitors**: Explore projects and transparency dashboard without an account.
 
 ## Contribution Types
 
@@ -37,17 +37,17 @@ Open [http://localhost:3000](http://localhost:3000).
 
 The project is ready for backend integration:
 
-- **`src/lib/api/`** — API client, types, and endpoint constants
-- **`src/lib/api/types.ts`** — Shared types (Project, User, Partner, etc.)
-- **`src/lib/api/client.ts`** — `api.get()`, `api.post()`, etc. with auth headers
-- **`src/lib/api/endpoints.ts`** — Centralized endpoint paths
+- **`src/lib/api/`**: API client, types, and endpoint constants
+- **`src/lib/api/types.ts`**: Shared types (Project, User, Partner, etc.)
+- **`src/lib/api/client.ts`**: `api.get()`, `api.post()`, etc. with auth headers
+- **`src/lib/api/endpoints.ts`**: Centralized endpoint paths
 
 Set `NEXT_PUBLIC_API_URL` in `.env.local` when your backend is deployed.
 
 ## Auth & Protected Routes
 
-- **Auth context** — `src/lib/auth/AuthContext.tsx`
-- **Protected routes** — `/contribute/[id]`, `/requests/new` require sign-in
+- **Auth context**: `src/lib/auth/AuthContext.tsx`
+- **Protected routes**: `/contribute/[id]`, `/requests/new` require sign-in
 - Login redirects to `returnUrl` query param after successful auth
 
 ## Tech Stack
